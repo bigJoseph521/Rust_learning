@@ -1,0 +1,15 @@
+/target
+
+Cargo.lock
+
+.DS_Store
+
+.cursor/
+.idea/
+
+.env
+.env.*
+
+/tmp/
+
+**/*.rs.bk
